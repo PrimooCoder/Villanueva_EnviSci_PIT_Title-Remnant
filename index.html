@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biodiversity Loss in the Asia-Pacific | Remnant</title>
+  <meta name="description" content="Causes, effects and solutions for biodiversity loss in the Asia-Pacific.">
+  
+  <!-- Google Fonts: Fraunces (Editorial Serif) & Plus Jakarta Sans (Clean Humanist Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,800;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['Fraunces', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            mist: '#F4F7FA',
+            frost: '#EBF1F6',
+            abyss: '#0C2340',
+            midnight: '#133863',
+            cobalt: '#1D63B8',
+            cyanTeal: '#0E7490',
+            seafoam: '#15807A',
+            ink: '#0F172A',
+            muted: '#475569'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom Editorial Styling & Dialog Animations */
+    body {
+      background-color: #F4F7FA;
+      color: #0F172A;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    }
+
+    /* Native Dialog Backdrop & Entrance */
+    dialog::backdrop {
+      background: rgba(12, 35, 64, 0.75);
+      backdrop-filter: blur(4px);
+      animation: fadeIn 0.2s ease-out;
+    }
+
+    dialog[open] {
+      animation: slideUp 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideUp {
+      from {
+        opacity: 0;
+        transform: translateY(16px) scale(0.98);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    /* Hide scrollbar on trending ticker */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-abyss selection:text-mist">
+
+  <!-- Skip Link for Accessibility -->
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-abyss focus:text-white focus:px-4 focus:py-2 focus:rounded-lg focus:font-semibold">
+    Skip to main content
+  </a>
+
+  <!-- Top Trending Ticker Bar -->
+  <div class="bg-[#071629] text-mist/90 text-xs sm:text-sm border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex items-center gap-3 overflow-x-auto no-scrollbar whitespace-nowrap">
+      <span class="inline-flex items-center gap-1.5 font-bold uppercase tracking-wider text-[11px] text-sky-300 shrink-0">
+        <span class="w-2 h-2 rounded-full bg-cobalt animate-pulse"></span>
+        Trending Focus
+      </span>
+      <span class="text-white/25">|</span>
+      <div class="flex items-center gap-4 sm:gap-6">
+        <button type="button" data-open="climate" class="hover:text-white underline decoration-white/40 underline-offset-4 hover:decoration-sky-300 transition-colors cursor-pointer font-medium">
+          Coral bleaching
+        </button>
+        <button type="button" data-open="trade" class="hover:text-white underline decoration-white/40 underline-offset-4 hover:decoration-sky-300 transition-colors cursor-pointer font-medium">
+          Illegal wildlife trade
+        </button>
+        <button type="button" data-open="restore" class="hover:text-white underline decoration-white/40 underline-offset-4 hover:decoration-sky-300 transition-colors cursor-pointer font-medium">
+          Restoring mangroves
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Editorial Header -->
+  <header class="sticky top-0 z-40 bg-abyss/95 backdrop-blur-md text-mist border-b border-white/10 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-6">
+      <!-- Brand Mark -->
+      <a href="#top" class="flex items-center gap-2.5 group focus:outline-none">
+        <span class="w-8 h-8 rounded-lg bg-mist text-abyss flex items-center justify-center font-serif font-extrabold text-xl group-hover:bg-sky-200 transition-colors">
+          R
+        </span>
+        <span class="font-serif font-bold text-2xl tracking-tight text-white">Remnant</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav id="nav" aria-label="Main" class="hidden md:flex items-center gap-8 text-sm font-semibold tracking-wide text-mist/85">
+        <a href="#top" class="hover:text-white transition-colors py-1 border-b-2 border-transparent hover:border-sky-300">Overview</a>
+        <a href="#facts" class="hover:text-white transition-colors py-1 border-b-2 border-transparent hover:border-sky-300">Quick Facts</a>
+        <a href="#topics" class="hover:text-white transition-colors py-1 border-b-2 border-transparent hover:border-sky-300">Explore Topics</a>
+        <a href="#why-protect" class="hover:text-white transition-colors py-1 border-b-2 border-transparent hover:border-sky-300">Why Protect</a>
+        <a href="#sources" class="hover:text-white transition-colors py-1 border-b-2 border-transparent hover:border-sky-300">Sources</a>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="flex items-center gap-3">
+        <a href="#sources" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-mist/30 text-xs font-bold uppercase tracking-wider text-white hover:bg-mist hover:text-abyss transition-all">
+          Data Sources
+        </a>
+        <button id="menu" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu" class="md:hidden p-2.5 rounded-lg border border-white/25 text-white hover:bg-white/10 transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav" class="hidden md:hidden bg-midnight border-t border-white/10 px-4 pt-2 pb-5 space-y-1">
+      <a href="#top" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-semibold text-white hover:bg-white/10">Overview</a>
+      <a href="#facts" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-semibold text-white hover:bg-white/10">Quick Facts</a>
+      <a href="#topics" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-semibold text-white hover:bg-white/10">Explore Topics</a>
+      <a href="#why-protect" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-semibold text-white hover:bg-white/10">Why Protect</a>
+      <a href="#sources" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-semibold text-white hover:bg-white/10">Sources & Reading</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section id="top" class="pt-8 sm:pt-12 pb-10 sm:pb-14">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Breadcrumbs -->
+        <nav aria-label="Breadcrumb" class="mb-5">
+          <ol class="flex flex-wrap items-center gap-2 text-xs font-semibold uppercase tracking-wider text-muted">
+            <li><a href="#top" class="hover:text-abyss transition-colors">Home</a></li>
+            <li aria-hidden="true" class="text-muted/50">/</li>
+            <li><a href="#top" class="hover:text-abyss transition-colors">Biodiversity</a></li>
+            <li aria-hidden="true" class="text-muted/50">/</li>
+            <li aria-current="page" class="text-abyss font-bold">Asia-Pacific</li>
+          </ol>
+        </nav>
+
+        <!-- Editorial Header Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end mb-8 sm:mb-10">
+          <div class="lg:col-span-7">
+            <span class="inline-block px-3 py-1 rounded-full bg-abyss/10 text-abyss text-xs font-bold uppercase tracking-widest mb-4">
+              Regional Ecological Report
+            </span>
+            <h1 class="font-serif font-extrabold text-4xl sm:text-5xl lg:text-6xl text-abyss tracking-tight leading-[1.06]">
+              Biodiversity Loss in the Asia-Pacific
+            </h1>
+          </div>
+          <div class="lg:col-span-5 lg:pb-1">
+            <p class="text-lg sm:text-xl text-muted leading-relaxed font-normal">
+              Why the Asia-Pacific is losing its wildlife, what it costs people, and what can be done to protect and restore fragile ecosystems.
+            </p>
+          </div>
+        </div>
+
+        <!-- Framed Editorial Banner Image -->
+        <div class="relative rounded-2xl overflow-hidden bg-abyss shadow-xl border border-abyss/10">
+          <img 
+            id="hero-banner"
+            src="https://sb.ecobnb.net/app/uploads/sites/3/2022/04/copertina-1-1170x490.jpg" 
+            alt="Misty forest canopy at sunset across the Asia-Pacific" 
+            class="w-full h-[260px] sm:h-[380px] lg:h-[440px] object-cover object-center"
+            onerror="this.onerror=null; this.src='data:image/svg+xml;charset=UTF-8,' + encodeURIComponent('<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'1200\' height=\'480\' viewBox=\'0 0 1200 480\'><defs><linearGradient id=\'g\' x1=\'0\' y1=\'0\' x2=\'1\' y2=\'1\'><stop offset=\'0%\' stop-color=\'#0C2340\'/><stop offset=\'100%\' stop-color=\'#0E7490\'/></linearGradient></defs><rect width=\'1200\' height=\'480\' fill=\'url(#g)\'/><text x=\'60\' y=\'255\' fill=\'#F4F7FA\' font-family=\'Georgia,serif\' font-size=\'42\' font-weight=\'700\'>Asia-Pacific Forests &amp; Reefs</text></svg>');"
+          >
+          <div class="absolute inset-0 bg-gradient-to-t from-abyss/85 via-abyss/20 to-transparent pointer-events-none"></div>
+          <div class="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-6 flex flex-wrap items-center justify-between gap-3 text-white">
+            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-black/45 backdrop-blur-md text-xs font-semibold border border-white/15">
+              <span class="w-2 h-2 rounded-full bg-sky-400"></span>
+              4 Critical Biomes: Forests · Reefs · Mangroves · Islands
+            </span>
+            <a href="#topics" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-mist text-abyss text-xs font-bold hover:bg-sky-200 transition-colors shadow">
+              Explore Causes & Effects ↓
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Facts Strip -->
+    <section id="facts" aria-label="Quick facts" class="py-6 sm:py-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="sr-only">Quick facts</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">
+          
+          <!-- Fact 1 -->
+          <div class="bg-white rounded-2xl p-6 sm:p-7 border border-abyss/10 shadow-sm relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-1.5 h-full bg-cobalt"></div>
+            <span class="text-xs font-bold uppercase tracking-wider text-cobalt block mb-1">Wildlife Decline</span>
+            <b class="font-serif font-extrabold text-3xl sm:text-4xl text-abyss block mb-2">About 60%</b>
+            <span class="text-sm sm:text-base text-muted leading-snug block">
+              Average fall in monitored wildlife populations since 1970 (Living Planet Report 2024)
+            </span>
+          </div>
+
+          <!-- Fact 2 -->
+          <div class="bg-white rounded-2xl p-6 sm:p-7 border border-abyss/10 shadow-sm relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-1.5 h-full bg-cyanTeal"></div>
+            <span class="text-xs font-bold uppercase tracking-wider text-cyanTeal block mb-1">Marine Epicentre</span>
+            <b class="font-serif font-extrabold text-3xl sm:text-4xl text-abyss block mb-2">About 76%</b>
+            <span class="text-sm sm:text-base text-muted leading-snug block">
+              Of the world's known coral species live within the Asia-Pacific Coral Triangle
+            </span>
+          </div>
+
+          <!-- Fact 3 -->
+          <div class="bg-white rounded-2xl p-6 sm:p-7 border border-abyss/10 shadow-sm relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-1.5 h-full bg-seafoam"></div>
+            <span class="text-xs font-bold uppercase tracking-wider text-seafoam block mb-1">Critically Endangered</span>
+            <b class="font-serif font-extrabold text-3xl sm:text-4xl text-abyss block mb-2">Under 100</b>
+            <span class="text-sm sm:text-base text-muted leading-snug block">
+              Javan rhinos remain in the wild, surviving in a single protected park in Indonesia
+            </span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Explorer Section -->
+    <section id="topics" class="py-12 sm:py-16 bg-frost border-y border-abyss/10 mt-4">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Section Intro -->
+        <div class="max-w-2xl mb-8">
+          <span class="text-xs font-bold uppercase tracking-widest text-cobalt block mb-2">Interactive Field Guide</span>
+          <h2 class="font-serif font-bold text-3xl sm:text-4xl text-abyss tracking-tight mb-3">
+            Explore Causes &amp; Effects
+          </h2>
+          <p class="text-muted text-base sm:text-lg">
+            Filter by thematic category or biome to examine what is driving biodiversity loss across the region and its cascading impacts.
+          </p>
+        </div>
+
+        <!-- Filter Controls Bar -->
+        <div class="bg-white p-4 sm:p-5 rounded-2xl border border-abyss/10 shadow-sm mb-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          
+          <!-- Category Filter Tabs -->
+          <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter by type">
+            <button type="button" class="tbtn px-4 py-2 rounded-full text-sm font-bold border-2 transition-all cursor-pointer" data-t="All" aria-pressed="false">
+              All Topics
+            </button>
+            <button type="button" class="tbtn px-4 py-2 rounded-full text-sm font-bold border-2 transition-all cursor-pointer" data-t="Cause" aria-pressed="true">
+              Cause
+            </button>
+            <button type="button" class="tbtn px-4 py-2 rounded-full text-sm font-bold border-2 transition-all cursor-pointer" data-t="Effect" aria-pressed="false">
+              Effect
+            </button>
+          </div>
+
+          <!-- Habitat Dropdown & Live Count -->
+          <div class="flex flex-wrap items-center justify-between sm:justify-end gap-4 pt-2 lg:pt-0 border-t lg:border-t-0 border-abyss/10">
+            <label for="habitat" class="inline-flex items-center gap-2.5 text-sm font-bold text-abyss">
+              <span>Habitat:</span>
+              <select id="habitat" class="bg-mist border border-abyss/25 text-abyss rounded-full px-4 py-2 text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-abyss cursor-pointer">
+                <option value="ALL">All Habitats</option>
+                <option value="F">Forests</option>
+                <option value="R">Reefs</option>
+                <option value="M">Mangroves</option>
+                <option value="I">Islands</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <!-- Live Status Counter & Active Filter Reset -->
+        <div class="flex items-center justify-between mb-6 text-sm">
+          <p id="count" class="font-semibold text-muted" aria-live="polite">Showing topics...</p>
+          <button id="reset-filters" type="button" class="hidden text-xs font-bold uppercase tracking-wider text-cobalt hover:underline cursor-pointer">
+            Reset filters
+          </button>
+        </div>
+
+        <!-- Cards Grid -->
+        <div id="grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+        <!-- Empty State (if combination yields 0 results) -->
+        <div id="empty-state" class="hidden bg-white rounded-2xl p-10 text-center border border-abyss/10 my-4">
+          <p class="font-serif text-xl font-bold text-abyss mb-2">No matching topics found</p>
+          <p class="text-muted text-sm mb-4">Try selecting "All Habitats" or switching to another category tab.</p>
+          <button type="button" id="empty-reset" class="px-5 py-2.5 rounded-full bg-abyss text-white text-sm font-bold hover:bg-midnight transition-colors cursor-pointer">
+            Show All Topics
+          </button>
+        </div>
+
+        <!-- Load More Button -->
+        <div class="text-center mt-10">
+          <button id="more" type="button" class="inline-flex items-center gap-2 px-7 py-3 rounded-full border-2 border-abyss text-abyss font-bold text-sm hover:bg-abyss hover:text-white transition-all cursor-pointer shadow-sm">
+            Load more topics
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- One Small Action: One Small Action: One Big Solution Section -->
+    <section id="actions-section" class="py-14 sm:py-20 bg-white border-y border-abyss/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Section Header & Quote -->
+        <div class="max-w-3xl mb-12">
+          <span class="text-xs font-bold uppercase tracking-widest text-seafoam block mb-2">Conservation Blueprint</span>
+          <h2 class="font-serif font-bold text-3xl sm:text-4xl lg:text-5xl text-abyss tracking-tight mb-4">
+            One Small Action: One Small Action: One Big Solution
+          </h2>
+          <p class="text-muted text-base sm:text-lg mb-6">
+            Addressing biodiversity loss across the Asia-Pacific requires coordinated strategies across governments, Indigenous communities, supply chains, and individuals. 
+          </p>
+          <div class="inline-flex flex-wrap items-center gap-3 px-5 py-3 rounded-2xl bg-frost border border-abyss/10 text-sm font-semibold text-abyss shadow-sm">
+            <span class="w-2.5 h-2.5 rounded-full bg-seafoam animate-pulse"></span>
+            <em>“Small action, big solution — every choice ripples across our shared ecosystems.”</em>
+          </div>
+        </div>
+
+        <!-- 10 Action Cards Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          
+          <!-- Action 1 -->
+          <div class="bg-mist rounded-2xl p-6 sm:p-7 border border-abyss/15 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-seafoam text-white">Action 01</span>
+                <span class="text-xs font-bold text-muted">Forests · Reefs · Mangroves · Islands</span>
+              </div>
+              <h3 class="font-serif font-bold text-xl text-abyss mb-2">Protect what is left</h3>
+              <p class="text-sm font-semibold text-cobalt mb-3">30% of land and sea by 2030</p>
+              <p class="text-sm text-muted leading-relaxed">
+                Protecting key forests, reefs and wetlands is the cheapest way to prevent loss. Governments agreed under the Kunming-Montreal Global Biodiversity Framework to protect 30% of land and sea by 2030.
+              </p>
+            </div>
+            <div class="mt-6 pt-3 border-t border-abyss/10 text-xs font-bold text-abyss">
+              Proper funding &amp; enforcement required
+            </div>
+          </div>
+
+          <!-- Action 2 -->
+          <div class="bg-mist rounded-2xl p-6 sm:p-7 border border-abyss/15 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-seafoam text-white">Action 02</span>
+                <span class="text-xs font-bold text-muted">Forests · Reefs · Islands</span>
+              </div>
+              <h3 class="font-serif font-bold text-xl text-abyss mb-2">Local &amp; Indigenous stewardship</h3>
+              <p class="text-sm font-semibold text-cobalt mb-3">People who rely on nature make the rules</p>
+              <p class="text-sm text-muted leading-relaxed">
+                Community-managed areas, including locally managed marine areas across the Pacific, often protect nature well. Recognising Indigenous land rights is one of the most effective ways to keep forests standing.
+              </p>
+            </div>
+            <div class="mt-6 pt-3 border-t border-abyss/10 text-xs font-bold text-abyss">
+              Empowering local guardians
+            </div>
+          </div>
+
+          <!-- Action 3 -->
+          <div class="bg-mist rounded-2xl p-6 sm:p-7 border border-abyss/15 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-seafoam text-white">Action 03</span>
+                <span class="text-xs font-bold text-muted">Forests · Reefs · Mangroves</span>
+              </div>
+              <h3 class="font-serif font-bold text-xl text-abyss mb-2">Restore damaged habitats</h3>
+              <p class="text-sm font-semibold text-cobalt mb-3">Replant, regrow, recover</p>
+              <p class="text-sm text-muted leading-relaxed">
+                Mangroves can be replanted, reefs helped to regrow, and degraded forest can recover. Restoration works best when the right species go in the right place and local people help look after them.
+              </p>
+            </div>
+            <div class="mt-6 pt-3 border-t border-abyss/10 text-xs font-bold text-abyss">
+              Targeted ecological restoration
+            </div>
+          </div>
+
+          <!-- Action 4 -->
+          <div class="bg-mist rounded-2xl p-6 sm:p-7 border border-abyss/15 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-seafoam text-white">Action 04</span>
+                <span class="text-xs font-bold text-muted">Forests · Mangroves</span>
+              </div>
+              <h3 class="font-serif font-bold text-xl text-abyss mb-2">Cleaner supply chains</h3>
+              <p class="text-sm font-semibold text-cobalt mb-3">Buy and sell without clearing forest</p>
+              <p class="text-sm text-muted leading-relaxed">
+                Companies and buyers can avoid products linked to forest clearing, such as palm oil, paper and timber, and choose sustainably sourced seafood. Clear labelling and traceability make this possible.
+              </p>
+            </div>
+            <div class="mt-6 pt-3 border-t border-abyss/10 text-xs font-bold text-abyss">
+              Corporate accountability &amp; traceability
+            </div>
+          </div>
+
+          <!-- Action 5 -->
+          <div class="bg-mist rounded-2xl p-6 sm:p-7 border border-abyss/15 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-seafoam text-white">Action 05</span>
+                <span class="text-xs font-bold text-muted">Forests · Islands</span>
+              </div>
+              <h3 class="font-serif font-bold text-xl text-abyss mb-2">Stop illegal wildlife trade</h3>
+              <p class="text-sm font-semibold text-cobalt mb-3">Enforcement and less demand</p>
+              <p class="text-sm text-muted leading-relaxed">
+                Stronger enforcement, penalties for traffickers, and campaigns that reduce demand all help. So does giving hunters and traders other ways to earn a living.
+              </p>
+            </div>
+            <div class="mt-6 pt-3 border-t border-abyss/10 text-xs font-bold text-abyss">
+              Targeting trafficking &amp; market demand
+            </div>
+          </div>
+
+          <!-- Action 6 -->
+          <div class="bg-mist rounded-2xl p-6 sm:p-7 border border-abyss/15 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-seafoam text-white">Action 06</span>
+                <span class="text-xs font-bold text-muted">Reefs</span>
+              </div>
+              <h3 class="font-serif font-bold text-xl text-abyss mb-2">Manage fisheries well</h3>
+              <p class="text-sm font-semibold text-cobalt mb-3">Give fish time to recover</p>
+              <p class="text-sm text-muted leading-relaxed">
+                Catch limits, no-take zones, a ban on blast fishing and controls on fishing gear give fish time to recover and help nearby fisheries thrive again.
+              </p>
+            </div>
+            <div class="mt-6 pt-3 border-t border-abyss/10 text-xs font-bold text-abyss">
+              Sustainable marine harvesting
+            </div>
+          </div>
+
+          <!-- Action 7 -->
+          <div class="bg-mist rounded-2xl p-6 sm:p-7 border border-abyss/15 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-seafoam text-white">Action 07</span>
+                <span class="text-xs font-bold text-muted">Reefs · Mangroves · Islands</span>
+              </div>
+              <h3 class="font-serif font-bold text-xl text-abyss mb-2">Climate action &amp; invasive control</h3>
+              <p class="text-sm font-semibold text-cobalt mb-3">Cut emissions, remove predators</p>
+              <p class="text-sm text-muted leading-relaxed">
+                Cutting greenhouse gas emissions gives reefs and islands the best chance. On islands, removing invasive predators has already allowed some seabirds and reptiles to recover.
+              </p>
+            </div>
+            <div class="mt-6 pt-3 border-t border-abyss/10 text-xs font-bold text-abyss">
+              Ecosystem resilience &amp; biosecurity
+            </div>
+          </div>
+
+          <!-- Action 8 -->
+          <div class="bg-mist rounded-2xl p-6 sm:p-7 border border-abyss/15 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-seafoam text-white">Action 08</span>
+                <span class="text-xs font-bold text-muted">Forests · Reefs · Mangroves · Islands</span>
+              </div>
+              <h3 class="font-serif font-bold text-xl text-abyss mb-2">What individuals can do</h3>
+              <p class="text-sm font-semibold text-cobalt mb-3">Small choices add up</p>
+              <p class="text-sm text-muted leading-relaxed">
+                Choose certified products, avoid wildlife souvenirs and exotic pets, take care around coral when swimming or diving, reduce plastic waste, and support local conservation groups.
+              </p>
+            </div>
+            <div class="mt-6 pt-3 border-t border-abyss/10 text-xs font-bold text-abyss">
+              Everyday consumer choices
+            </div>
+          </div>
+
+          <!-- Action 9 -->
+          <div class="bg-mist rounded-2xl p-6 sm:p-7 border border-abyss/15 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-seafoam text-white">Action 09</span>
+                <span class="text-xs font-bold text-muted">Forests · Mangroves</span>
+              </div>
+              <h3 class="font-serif font-bold text-xl text-abyss mb-2">Establish wildlife corridors</h3>
+              <p class="text-sm font-semibold text-cobalt mb-3">Reconnecting fragmented habitats</p>
+              <p class="text-sm text-muted leading-relaxed">
+                Creating forested pathways between isolated reserves allows large mammals and seed-dispersing species to move freely, reducing genetic isolation and supporting forest regeneration.
+              </p>
+            </div>
+            <div class="mt-6 pt-3 border-t border-abyss/10 text-xs font-bold text-abyss">
+              Landscape connectivity
+            </div>
+          </div>
+
+          <!-- Action 10 -->
+          <div class="bg-mist rounded-2xl p-6 sm:p-7 border border-abyss/15 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-seafoam text-white">Action 10</span>
+                <span class="text-xs font-bold text-muted">Forests · Reefs · Mangroves · Islands</span>
+              </div>
+              <h3 class="font-serif font-bold text-xl text-abyss mb-2">Community education &amp; science</h3>
+              <p class="text-sm font-semibold text-cobalt mb-3">Empowering local guardians</p>
+              <p class="text-sm text-muted leading-relaxed">
+                Citizen science initiatives and school programs build local ecological awareness, equipping communities with the data and knowledge needed to steward their natural resources effectively.
+              </p>
+            </div>
+            <div class="mt-6 pt-3 border-t border-abyss/10 text-xs font-bold text-abyss">
+              Knowledge sharing &amp; capacity building
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+        <!-- Why Should We Protect It? & Benefits Section -->
+    <section id="why-protect" aria-labelledby="why-protect-heading" class="pt-14 sm:pt-20 pb-2">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-3xl p-7 sm:p-10 lg:p-12 border border-abyss/10 shadow-sm">
+          
+          <!-- Editorial Header -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-end pb-8 mb-8 border-b border-abyss/10">
+            <div class="lg:col-span-6">
+              <span class="text-xs font-bold uppercase tracking-widest text-seafoam block mb-2">The Case for Conservation</span>
+              <h2 id="why-protect-heading" class="font-serif font-bold text-3xl sm:text-4xl text-abyss tracking-tight leading-tight">
+                Why Should We Protect It?
+              </h2>
+            </div>
+            <div class="lg:col-span-6">
+              <p class="text-base sm:text-lg text-muted leading-relaxed">
+                Across the Asia-Pacific, intact ecosystems are not a luxury—they are the living infrastructure that feeds communities, buffers coastlines from extreme weather, stabilizes the global climate, and sustains local economies.
+              </p>
+            </div>
+          </div>
+
+          <!-- Benefits Sub-Header -->
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
+            <h3 class="font-serif font-bold text-xl sm:text-2xl text-abyss">
+              Core Benefits of Protecting Regional Biodiversity
+            </h3>
+            <span class="text-xs font-bold uppercase tracking-wider text-muted">6 Pillars of Ecological &amp; Human Value</span>
+          </div>
+
+          <!-- Benefits Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+            
+            <!-- Benefit 1 -->
+            <div class="rounded-2xl p-6 bg-mist border border-abyss/10 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-cobalt/15 text-cobalt font-extrabold text-xs">01</span>
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-cobalt">Livelihoods &amp; Nutrition</span>
+                </div>
+                <h4 class="font-serif font-bold text-lg text-abyss mb-2">Food Security &amp; Fisheries</h4>
+                <p class="text-sm text-muted leading-relaxed">
+                  Healthy coral reefs, mangroves, and rivers serve as nurseries for commercial and subsistence fish, providing essential protein and daily income for hundreds of millions of coastal and rural people.
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-abyss/10 text-xs font-semibold text-abyss/80">
+                Sustains coastal economies &amp; small-scale fishers
+              </div>
+            </div>
+
+            <!-- Benefit 2 -->
+            <div class="rounded-2xl p-6 bg-mist border border-abyss/10 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-cyanTeal/15 text-cyanTeal font-extrabold text-xs">02</span>
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-cyanTeal">Disaster Resilience</span>
+                </div>
+                <h4 class="font-serif font-bold text-lg text-abyss mb-2">Natural Storm &amp; Flood Defense</h4>
+                <p class="text-sm text-muted leading-relaxed">
+                  Coral reefs break incoming wave energy while dense mangrove root systems absorb storm surges and stabilize shorelines, shielding towns and farmland from cyclones, erosion, and sea-level rise.
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-abyss/10 text-xs font-semibold text-abyss/80">
+                Reduces coastal flood damage at a fraction of seawall costs
+              </div>
+            </div>
+
+            <!-- Benefit 3 -->
+            <div class="rounded-2xl p-6 bg-mist border border-abyss/10 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-seafoam/15 text-seafoam font-extrabold text-xs">03</span>
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-seafoam">Climate Regulation</span>
+                </div>
+                <h4 class="font-serif font-bold text-lg text-abyss mb-2">Massive Carbon Storage</h4>
+                <p class="text-sm text-muted leading-relaxed">
+                  Tropical rainforests, peatlands, and blue-carbon ecosystems like mangroves and seagrass beds lock away billions of tonnes of carbon that would otherwise accelerate global warming if cleared.
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-abyss/10 text-xs font-semibold text-abyss/80">
+                Mangroves store up to 4× more carbon per hectare than land forests
+              </div>
+            </div>
+
+            <!-- Benefit 4 -->
+            <div class="rounded-2xl p-6 bg-mist border border-abyss/10 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-cobalt/15 text-cobalt font-extrabold text-xs">04</span>
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-cobalt">Watersheds &amp; Crops</span>
+                </div>
+                <h4 class="font-serif font-bold text-lg text-abyss mb-2">Clean Water &amp; Pollination</h4>
+                <p class="text-sm text-muted leading-relaxed">
+                  Forested watersheds filter freshwater supplies and prevent landslides, while wild insects, birds, and bats pollinate staple fruits, vegetables, and cash crops across the region.
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-abyss/10 text-xs font-semibold text-abyss/80">
+                Protects downstream agriculture &amp; municipal water
+              </div>
+            </div>
+
+            <!-- Benefit 5 -->
+            <div class="rounded-2xl p-6 bg-mist border border-abyss/10 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-cyanTeal/15 text-cyanTeal font-extrabold text-xs">05</span>
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-cyanTeal">Public Health</span>
+                </div>
+                <h4 class="font-serif font-bold text-lg text-abyss mb-2">Medicines &amp; Disease Buffering</h4>
+                <p class="text-sm text-muted leading-relaxed">
+                  Rich terrestrial and marine biodiversity provides vital compounds for modern pharmaceuticals while keeping intact wildlife habitats balanced, reducing spillover risks of zoonotic diseases.
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-abyss/10 text-xs font-semibold text-abyss/80">
+                Safeguards human health &amp; future medical discoveries
+              </div>
+            </div>
+
+            <!-- Benefit 6 -->
+            <div class="rounded-2xl p-6 bg-mist border border-abyss/10 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-seafoam/15 text-seafoam font-extrabold text-xs">06</span>
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-seafoam">Heritage &amp; Growth</span>
+                </div>
+                <h4 class="font-serif font-bold text-lg text-abyss mb-2">Sustainable Ecotourism &amp; Culture</h4>
+                <p class="text-sm text-muted leading-relaxed">
+                  Vibrant reefs, rainforests, and iconic wildlife drive nature-based tourism revenue and preserve the cultural, spiritual, and ancestral heritage of Indigenous and local communities.
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-abyss/10 text-xs font-semibold text-abyss/80">
+                Supports long-term green jobs &amp; cultural identity
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing Editorial Quote -->
+    <section aria-label="Closing reflection" class="pb-16 sm:pb-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <figure class="bg-abyss text-mist rounded-3xl p-8 sm:p-12 lg:p-14 border border-white/10 shadow-xl relative overflow-hidden">
+          <div class="relative z-10 max-w-4xl">
+            <span class="inline-block px-3 py-1 rounded-full bg-sky-300/15 text-sky-300 text-xs font-bold uppercase tracking-widest mb-5">
+              Closing Reflection
+            </span>
+            <blockquote class="font-serif italic font-medium text-2xl sm:text-3xl lg:text-4xl text-white leading-snug mb-6">
+              “In the end, we will conserve only what we love; we will love only what we understand; and we will understand only what we are taught.”
+            </blockquote>
+            <figcaption class="flex items-center gap-3 text-sm font-semibold text-sky-200/90">
+              <span class="w-8 h-0.5 bg-sky-400"></span>
+              <span>Baba Dioum, Senegalese Forestry Engineer &amp; Conservationist</span>
+            </figcaption>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Sources and Further Reading -->
+    <section id="sources" class="py-14 sm:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-3xl p-7 sm:p-10 lg:p-12 border border-abyss/10 shadow-sm">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <div class="lg:col-span-5">
+              <span class="text-xs font-bold uppercase tracking-widest text-seafoam block mb-2">References &amp; Verification</span>
+              <h2 class="font-serif font-bold text-2xl sm:text-3xl text-abyss mb-3">
+                Sources and further reading
+              </h2>
+              <p class="text-sm text-muted leading-relaxed">
+                Explore the websites I used as references to build this site and to verify the information I state.
+              </p>
+            </div>
+            <div class="lg:col-span-7">
+              <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-sm font-medium text-ink">
+                <li>
+                  <a href="https://livingplanet.panda.org/" target="_blank" rel="noopener noreferrer" class="group flex items-start justify-between gap-2.5 p-3.5 rounded-xl bg-mist border border-abyss/5 hover:border-cobalt/40 hover:bg-frost transition-all h-full">
+                    <span class="flex items-start gap-2.5">
+                      <span class="text-cobalt font-bold">01.</span>
+                      <span class="group-hover:text-cobalt group-hover:underline underline-offset-4 transition-colors">WWF, <em>Living Planet Report 2024</em></span>
+                    </span>
+                    <span class="text-cobalt/60 group-hover:text-cobalt group-hover:translate-x-0.5 transition-all shrink-0" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://www.iucnredlist.org/" target="_blank" rel="noopener noreferrer" class="group flex items-start justify-between gap-2.5 p-3.5 rounded-xl bg-mist border border-abyss/5 hover:border-cobalt/40 hover:bg-frost transition-all h-full">
+                    <span class="flex items-start gap-2.5">
+                      <span class="text-cobalt font-bold">02.</span>
+                      <span class="group-hover:text-cobalt group-hover:underline underline-offset-4 transition-colors">IUCN Red List of Threatened Species</span>
+                    </span>
+                    <span class="text-cobalt/60 group-hover:text-cobalt group-hover:translate-x-0.5 transition-all shrink-0" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://www.globalmangrovewatch.org/" target="_blank" rel="noopener noreferrer" class="group flex items-start justify-between gap-2.5 p-3.5 rounded-xl bg-mist border border-abyss/5 hover:border-cobalt/40 hover:bg-frost transition-all h-full">
+                    <span class="flex items-start gap-2.5">
+                      <span class="text-cobalt font-bold">03.</span>
+                      <span class="group-hover:text-cobalt group-hover:underline underline-offset-4 transition-colors">Global Mangrove Watch</span>
+                    </span>
+                    <span class="text-cobalt/60 group-hover:text-cobalt group-hover:translate-x-0.5 transition-all shrink-0" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://www.coraltriangleinitiative.org/" target="_blank" rel="noopener noreferrer" class="group flex items-start justify-between gap-2.5 p-3.5 rounded-xl bg-mist border border-abyss/5 hover:border-cobalt/40 hover:bg-frost transition-all h-full">
+                    <span class="flex items-start gap-2.5">
+                      <span class="text-cobalt font-bold">04.</span>
+                      <span class="group-hover:text-cobalt group-hover:underline underline-offset-4 transition-colors">Coral Triangle Initiative on Coral Reefs, Fisheries and Food Security</span>
+                    </span>
+                    <span class="text-cobalt/60 group-hover:text-cobalt group-hover:translate-x-0.5 transition-all shrink-0" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://www.cbd.int/gbf/" target="_blank" rel="noopener noreferrer" class="group flex items-start justify-between gap-2.5 p-3.5 rounded-xl bg-mist border border-abyss/5 hover:border-cobalt/40 hover:bg-frost transition-all h-full">
+                    <span class="flex items-start gap-2.5">
+                      <span class="text-cobalt font-bold">05.</span>
+                      <span class="group-hover:text-cobalt group-hover:underline underline-offset-4 transition-colors">Convention on Biological Diversity, Kunming-Montreal Global Biodiversity Framework</span>
+                    </span>
+                    <span class="text-cobalt/60 group-hover:text-cobalt group-hover:translate-x-0.5 transition-all shrink-0" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://ecobnb.com/" target="_blank" rel="noopener noreferrer" class="group flex items-start justify-between gap-2.5 p-3.5 rounded-xl bg-mist border border-abyss/5 hover:border-cobalt/40 hover:bg-frost transition-all h-full">
+                    <span class="flex items-start gap-2.5">
+                      <span class="text-cobalt font-bold">06.</span>
+                      <span class="group-hover:text-cobalt group-hover:underline underline-offset-4 transition-colors">Banner photography: Ecobnb</span>
+                    </span>
+                    <span class="text-cobalt/60 group-hover:text-cobalt group-hover:translate-x-0.5 transition-all shrink-0" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Topic Detail Modal (<dialog>) -->
+  <dialog id="dlg" aria-labelledby="dt" class="rounded-2xl p-0 max-w-2xl w-[calc(100%-2rem)] max-h-[90vh] overflow-y-auto bg-white text-ink shadow-2xl border border-abyss/15 m-auto">
+    <div class="relative">
+      <button id="dx" type="button" aria-label="Close modal" class="absolute top-3.5 right-3.5 z-20 w-10 h-10 rounded-full bg-white/95 text-abyss hover:bg-abyss hover:text-white flex items-center justify-center text-2xl font-bold shadow-md transition-colors cursor-pointer">
+        &times;
+      </button>
+      <div class="w-full aspect-[16/9] bg-abyss overflow-hidden">
+        <img id="di" alt="" class="w-full h-full object-cover object-center">
+      </div>
+    </div>
+    
+    <div class="p-6 sm:p-8">
+      <div class="flex flex-wrap items-center gap-2.5 mb-3">
+        <span id="dp" class="inline-block px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider"></span>
+        <span id="dh" class="text-xs font-bold text-muted bg-mist px-3 py-1 rounded-full border border-abyss/10"></span>
+      </div>
+      
+      <h2 id="dt" class="font-serif font-extrabold text-2xl sm:text-3xl text-abyss leading-tight mb-3"></h2>
+      <p id="dd" class="text-base sm:text-lg text-ink/90 leading-relaxed mb-5"></p>
+      
+      <div class="pt-4 border-t border-abyss/10 flex items-center justify-between">
+        <span class="text-xs text-muted font-medium">Remnant Asia-Pacific Briefing</span>
+        <button id="dx-bottom" type="button" class="px-4 py-2 rounded-full bg-mist hover:bg-abyss hover:text-white text-abyss text-xs font-bold transition-colors cursor-pointer">
+          Close briefing
+        </button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Floating Back to Top Button -->
+  <button id="totop" type="button" aria-label="Back to top" hidden class="fixed right-5 bottom-5 z-30 w-12 h-12 rounded-full bg-abyss text-white hover:bg-cobalt shadow-lg flex items-center justify-center text-lg font-bold transition-all cursor-pointer border border-white/15">
+    ↑
+  </button>
+
+  <!-- Editorial Footer -->
+  <footer class="bg-abyss text-mist/80 py-12 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+      <div>
+        <div class="flex items-center gap-2.5 mb-2">
+          <span class="w-7 h-7 rounded-md bg-mist text-abyss flex items-center justify-center font-serif font-extrabold text-base">R</span>
+          <strong class="font-serif text-xl text-white tracking-tight">Remnant</strong>
+        </div>
+        <p class="text-sm text-mist/70 max-w-md">
+          Biodiversity loss in the Asia-Pacific: documenting causes, human and ecological effects, and actionable solutions.
+        </p>
+      </div>
+      <a href="#top" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-white/25 text-xs font-bold uppercase tracking-wider text-white hover:bg-white hover:text-abyss transition-colors">
+        Back to top ↑
+      </a>
+    </div>
+  </footer>
+
+  <!-- Application Logic -->
+  <script>
+    const $ = (s, r = document) => r.querySelector(s);
+    const H = { F: 'Forests', R: 'Reefs', M: 'Mangroves', I: 'Islands' };
+    const FALLBACK_COLORS = { F: '#133863', R: '#0E7490', M: '#15807A', I: '#1E3A5F' };
+
+    // Generates crisp oceanic SVG fallbacks when external photos are absent or blocked
+    function makeFallbackImg(code, title, type) {
+      const bg = FALLBACK_COLORS[code] || '#0C2340';
+      const safeTitle = String(title || 'Remnant').replace(/[<&>"]/g, '');
+      const safeType = String(type || 'Field Note').toUpperCase();
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="540" viewBox="0 0 800 540">
+        <defs>
+          <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+          </pattern>
+        </defs>
+        <rect width="800" height="540" fill="${bg}"/>
+        <rect width="800" height="540" fill="url(#grid)"/>
+        <circle cx="700" cy="100" r="160" fill="rgba(255,255,255,0.04)"/>
+        <text x="48" y="210" fill="rgba(255,255,255,0.65)" font-family="system-ui,sans-serif" font-size="16" font-weight="700" letter-spacing="3">${safeType}</text>
+        <text x="48" y="265" fill="#F4F7FA" font-family="Georgia,serif" font-size="36" font-weight="700">${safeTitle}</text>
+        <line x1="48" y1="300" x2="140" y2="300" stroke="#7DD3FC" stroke-width="4" stroke-linecap="round"/>
+      </svg>`;
+      return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+    }
+
+    // Complete dataset of 18 Asia-Pacific biodiversity topics
+    const items = [
+      ['habitat','Cause','Habitat Loss','The primary driver of ecological decline','FM','Forests, peatlands, and wetlands are extensively cleared for agriculture, palm oil, pulpwood, mining, and infrastructure. Simultaneously, mangroves are removed for aquaculture ponds, ports, and coastal development. Remaining habitats are increasingly fragmented into isolated patches, preventing wide-ranging species such as tigers and elephants from sustaining viable populations.','https://www.treehugger.com/thmb/tjRS7BD_n63Bf32fxlyqFnl9-KU=/750x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(2127x0:2129x2):format(webp)/roosevelt-elk-cervus-elaphus-roosevelti-in-a-cut-forest-east-coast-near-telegraph-cove-vancouver-island-british-columbia-canada-july-590532428-5897a5553df78caebc299a6b.jpg'],
+      ['trade','Cause','Hunting and Wildlife Trade','Commercial exploitation for food, pets, and medicine','FI','Pangolins, songbirds, marine turtles, and apex predators are heavily targeted for meat, the exotic pet trade, souvenirs, and traditional medicine. Expanding logging and access roads further accelerate overhunting by penetrating remote ecosystems.','https://imgs.mongabay.com/wp-content/uploads/sites/20/2020/08/04045152/Photo-1.jpg'],
+      ['fishing','Cause','Overfishing','Unsustainable extraction and destructive gear','R','Overfishing and destructive practices—such as blast and cyanide fishing—inflict direct physical damage on coral reef structures. Removing critical herbivorous and predatory fish disrupts the ecological balance essential for reef resilience and health.','https://reefresilience.org/wp-content/uploads/Bombed-reef-in-Indonesia_-credit-Jeff-Yonover-1024x680.jpg'],
+      ['climate','Cause','Climate Change','Ocean warming, sea-level rise, and intensified fire','RMFI','Rising ocean temperatures trigger widespread coral bleaching events, while sea-level rise compresses low-lying coastal mangroves and island habitats. Altered rainfall patterns and prolonged dry seasons increase wildfire frequency, compounding stress across terrestrial and marine biomes.','https://www.noaa.gov/sites/default/files/styles/landscape_width_1275/public/2022-03/PHOTO-Climate-Collage-Diagonal-Design-NOAA-Communications-NO-NOAA-Logo.jpg'],
+      ['pollution','Cause','Pollution and Invasive Species','Chemical runoff, marine debris, and biological invasion','RMI','Plastic pollution, agricultural fertilizer runoff, and untreated sewage severely degrade freshwater rivers, coastal nurseries, and coral reefs. On isolated Pacific islands, introduced predators such as rats, cats, and snakes have devastated native bird and reptile populations.','https://media.greenmatters.com/brand-img/GY8lVT2qA/0x0/are-humans-an-invasive-species-1-1718756752212.jpg'],
+      ['species','Effect','Species and Ecosystem Loss','Accelerating extinction rates and diminished recovery capacity','FRMI','Unprecedented extinction rates deprive ecosystems of their capacity to recover from environmental shocks. For instance, the loss of seed-dispersing fauna fundamentally alters forest composition and natural regeneration pathways.','https://static01.nyt.com/images/2020/09/15/climate/15CLI-BIODIVERSITY1-alt/15CLI-BIODIVERSITY1-alt-jumbo-v3.jpg?quality=75&auto=avif'],
+      ['food','Effect','Food and Income at Risk','Vulnerability of millions dependent on fisheries','R','Hundreds of millions of coastal and rural residents rely on reef and pelagic fisheries for primary protein and livelihoods. As fish stocks and habitats decline, catch yields plummet, threatening community food security and regional economies.','https://eco-business.imgix.net/uploads/ebmedia/fileuploads/shutterstock_47765464.jpg?ar=16%3A10&auto=format&fit=crop&ixlib=django-1.2.0&q=85&width=320'],
+      ['storms','Effect','Weaker Protection from Storms','Heightened exposure to extreme weather','RM','Healthy coral reefs and mangrove forests act as natural breakwaters, dissipating wave energy and shielding coastlines. Their degradation leaves coastal communities and agricultural lands increasingly vulnerable to severe cyclones, storm surges, and coastal erosion.','https://www.barrierreef.org/generated/1280w-3-2/coral-rubble-jpg.jpg?1670544690'],
+      ['carbon','Effect','More Carbon Released','Accelerated feedback loops from stored carbon loss','FM','Intact forests, peatlands, and mangroves function as vital global carbon sinks. Clearing, draining, and burning these ecosystems releases massive quantities of stored greenhouse gases back into the atmosphere, accelerating climate change.','https://www.aramcoworld.com/-/media/aramco-world/articles/2023/drones-mangroves-and-carbon-superpowers-images/image-3.webp'],
+      ['health','Effect','Health and Economic Costs','Compromised ecosystem services and heightened disease risk','FRMI','Clean freshwater, natural pollination, ecotourism revenue, and pharmaceutical resources fundamentally depend on healthy, functional ecosystems. Furthermore, severe ecological disruption and wildlife exploitation heighten the risk of zoonotic disease spillover to human populations.','https://i.guim.co.uk/img/media/edbdffc3f9dced8545610302780001bdae357b2f/0_177_5464_3278/master/5464.jpg?width=465&dpr=1&s=none&crop=none']
+    ].map(a => ({
+      id: a[0],
+      type: a[1],
+      title: a[2],
+      sub: a[3],
+      h: [...a[4]],
+      body: a[5],
+      img: a[6],
+      fallback: makeFallbackImg(a[4][0], a[2], a[1]),
+      link: a[7]
+    }));
+
+    // Editorial Spotlight Tiles removed as requested
+    const tiles = [];
+
+    // Oceanic Pill Styling Helper
+    const TYPE_STYLES = {
+      Cause: {
+        badge: 'bg-cobalt text-white',
+        tabActive: 'bg-cobalt border-cobalt text-white shadow-sm',
+        tabInactive: 'bg-mist border-abyss/15 text-abyss hover:border-cobalt hover:text-cobalt'
+      },
+      Effect: {
+        badge: 'bg-cyanTeal text-white',
+        tabActive: 'bg-cyanTeal border-cyanTeal text-white shadow-sm',
+        tabInactive: 'bg-mist border-abyss/15 text-abyss hover:border-cyanTeal hover:text-cyanTeal'
+      },
+      All: {
+        badge: 'bg-abyss text-white',
+        tabActive: 'bg-abyss border-abyss text-white shadow-sm',
+        tabInactive: 'bg-mist border-abyss/15 text-abyss hover:border-abyss'
+      }
+    };
+
+    const state = { type: 'Cause', habitat: 'ALL', shown: 9 };
+
+    function bindFallback(imgEl, item) {
+      imgEl.onerror = () => {
+        if (imgEl.src !== item.fallback) {
+          imgEl.src = item.fallback;
+        }
+      };
+      imgEl.src = item.img || item.fallback;
+    }
+
+    // Filter Tab Listeners
+    document.querySelectorAll('.tbtn').forEach(b => {
+      b.addEventListener('click', () => {
+        state.type = b.dataset.t;
+        state.shown = 9;
+        render();
+      });
+    });
+
+    // Habitat Select Listener
+    const habitatSelect = $('#habitat');
+    if (habitatSelect) {
+      habitatSelect.addEventListener('change', e => {
+        state.habitat = e.target.value;
+        state.shown = 9;
+        render();
+      });
+    }
+
+    // Reset Filter Handlers
+    function resetAllFilters() {
+      state.type = 'All';
+      state.habitat = 'ALL';
+      state.shown = 9;
+      if (habitatSelect) habitatSelect.value = 'ALL';
+      render();
+    }
+
+    $('#reset-filters').addEventListener('click', resetAllFilters);
+    $('#empty-reset').addEventListener('click', resetAllFilters);
+
+    // Load More Handler
+    $('#more').addEventListener('click', () => {
+      state.shown += 9;
+      render();
+    });
+
+    function getFilteredList() {
+      return items.filter(x =>
+        (state.type === 'All' || x.type === state.type) &&
+        (state.habitat === 'ALL' || x.h.includes(state.habitat))
+      );
+    }
+
+    function render() {
+      const all = getFilteredList();
+      const vis = all.slice(0, state.shown);
+      const grid = $('#grid');
+      const emptyState = $('#empty-state');
+      const resetBtn = $('#reset-filters');
+
+      grid.innerHTML = '';
+
+      // Update live counter
+      const habitatLabel = state.habitat === 'ALL' ? '' : ` in ${H[state.habitat]}`;
+      const typeLabel = state.type === 'All' ? 'topics' : `${state.type.toLowerCase()} topic${all.length === 1 ? '' : 's'}`;
+      $('#count').textContent = `Showing ${vis.length} of ${all.length} ${typeLabel}${habitatLabel}.`;
+
+      // Toggle reset button visibility
+      resetBtn.classList.toggle('hidden', state.type === 'All' && state.habitat === 'ALL');
+
+      // Handle empty state
+      if (all.length === 0) {
+        emptyState.classList.remove('hidden');
+        $('#more').parentElement.hidden = true;
+      } else {
+        emptyState.classList.add('hidden');
+      }
+
+      // Render Cards & Spotlight Tiles
+      vis.forEach((x, i) => {
+        const badgeStyle = TYPE_STYLES[x.type]?.badge || 'bg-abyss text-white';
+        const card = document.createElement('button');
+        card.type = 'button';
+        card.className = 'group relative bg-white rounded-2xl overflow-hidden text-left border border-abyss/10 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-200 flex flex-col cursor-pointer focus:outline-none focus:ring-2 focus:ring-abyss';
+        
+        card.innerHTML = `
+          <div class="relative w-full aspect-[16/10] bg-abyss overflow-hidden">
+            <img alt="${x.title}" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-300">
+            <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full text-[11px] font-extrabold uppercase tracking-wider shadow-sm ${badgeStyle}">
+              ${x.type}
+            </span>
+          </div>
+          <div class="p-5 sm:p-6 flex-1 flex flex-col">
+            <h3 class="font-serif font-bold text-xl text-abyss group-hover:text-cobalt transition-colors leading-snug mb-2">
+              ${x.title}
+            </h3>
+            <p class="text-sm text-muted leading-relaxed mb-4 flex-1">
+              ${x.sub}
+            </p>
+            <div class="pt-3.5 border-t border-abyss/10 flex items-center justify-between gap-2">
+              <span class="text-xs font-bold text-abyss/80">
+                ${x.h.map(k => H[k]).join(' · ')}
+              </span>
+              <span class="text-xs font-bold text-cobalt group-hover:translate-x-0.5 transition-transform">
+                Read →
+              </span>
+            </div>
+          </div>
+        `;
+
+        bindFallback($('img', card), x);
+        card.addEventListener('click', () => openTopic(x.id));
+        grid.appendChild(card);
+
+        // Inject Spotlight Tile if matching active filter and position
+        const spotlight = tiles.find(t => t.type === state.type && t.after === i && state.habitat === 'ALL');
+        if (spotlight) {
+          const tile = document.createElement('div');
+          tile.className = 'bg-abyss text-mist rounded-2xl p-6 sm:p-7 flex flex-col justify-between shadow-md relative overflow-hidden border border-white/10';
+          tile.innerHTML = `
+            <div class="relative z-10">
+              <span class="inline-block px-2.5 py-0.5 rounded-full bg-sky-300/20 text-sky-300 text-[11px] font-bold uppercase tracking-widest mb-3">
+                Field Spotlight
+              </span>
+              <h3 class="font-serif font-bold text-2xl text-white leading-tight mb-2.5">
+                ${spotlight.title}
+              </h3>
+              <p class="text-sm text-mist/80 leading-relaxed mb-6">
+                ${spotlight.text}
+              </p>
+            </div>
+            <button type="button" class="relative z-10 self-start inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-mist text-abyss text-xs font-bold uppercase tracking-wider hover:bg-sky-200 transition-colors cursor-pointer">
+              Explore briefing →
+            </button>
+          `;
+          tile.querySelector('button').addEventListener('click', () => openTopic(spotlight.open));
+          grid.appendChild(tile);
+        }
+      });
+
+      // Update Load More visibility
+      $('#more').parentElement.hidden = vis.length >= all.length;
+
+      // Update Filter Tab active states
+      document.querySelectorAll('.tbtn').forEach(b => {
+        const isActive = b.dataset.t === state.type;
+        const styleSet = TYPE_STYLES[b.dataset.t] || TYPE_STYLES.All;
+        b.setAttribute('aria-pressed', String(isActive));
+        b.className = `tbtn px-4 py-2 rounded-full text-sm font-bold border-2 transition-all cursor-pointer ${isActive ? styleSet.tabActive : styleSet.tabInactive}`;
+      });
+    }
+
+    // Modal Dialog Controls
+    const dlg = $('#dlg');
+    function openTopic(id) {
+      const x = items.find(i => i.id === id);
+      if (!x) return;
+
+      const di = $('#di');
+      di.alt = x.title;
+      bindFallback(di, x);
+
+      const badgeStyle = TYPE_STYLES[x.type]?.badge || 'bg-abyss text-white';
+      const p = $('#dp');
+      p.textContent = x.type;
+      p.className = `inline-block px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider ${badgeStyle}`;
+
+      $('#dt').textContent = x.title;
+      $('#dd').textContent = x.body;
+      $('#dh').textContent = 'Habitats: ' + x.h.map(k => H[k]).join(', ');
+
+      if (typeof dlg.showModal === 'function') {
+        dlg.showModal();
+      } else {
+        dlg.setAttribute('open', '');
+      }
+    }
+
+    $('#dx').addEventListener('click', () => dlg.close());
+    $('#dx-bottom').addEventListener('click', () => dlg.close());
+    dlg.addEventListener('click', e => {
+      if (e.target === dlg) dlg.close();
+    });
+
+    // Trending Ticker Quick Open Buttons
+    document.querySelectorAll('[data-open]').forEach(b => {
+      b.addEventListener('click', () => openTopic(b.dataset.open));
+    });
+
+    // Mobile Menu Toggle
+    const menuBtn = $('#menu');
+    const mobileNav = $('#mobile-nav');
+    menuBtn.addEventListener('click', () => {
+      const isHidden = mobileNav.classList.toggle('hidden');
+      menuBtn.setAttribute('aria-expanded', String(!isHidden));
+    });
+
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileNav.classList.add('hidden');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Floating Back-to-Top Button
+    const up = $('#totop');
+    window.addEventListener('scroll', () => {
+      up.hidden = window.scrollY < 500;
+    }, { passive: true });
+    up.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    // Initial Render
+    render();
+  </script>
+</body>
+</html>
